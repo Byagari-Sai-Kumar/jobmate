@@ -62,24 +62,24 @@ const Login = () => {
         />
         <form className="formContainer" onSubmit={onSubmitUserDetails}>
           <label htmlFor="usernameInput" className="labelItem">
-            USERNAME
+            User Name
           </label>
           <input
             type="text"
             id="usernameInput"
             className="inputBox"
-            placeholder="Username"
+            placeholder="Enter user name"
             onChange={updateUserName}
             value={userName}
           />
           <label htmlFor="passwordInput" className="labelItem">
-            PASSWORD
+            Password
           </label>
           <input
             type="password"
             id="passwordInput"
             className="inputBox"
-            placeholder="Password"
+            placeholder="Enter password"
             onChange={updatePassword}
             value={password}
           />
